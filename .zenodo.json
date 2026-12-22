@@ -1,0 +1,35 @@
+{
+  "title": "MATLAB Simulation Suite for Soft-Decision Algebraic Decoding of Reed-Solomon Codes with Energy-Gated Multiplicity Assignment in M-FSK HF Modems",
+  "upload_type": "software",
+  "description": "Self-contained MATLAB simulation suite accompanying the paper by A. A. Malyutin, M. D. Portnichenko, and A. N. Zyuzin on soft-decision algebraic decoding of Reed-Solomon codes with energy-gated multiplicity assignment in M-FSK decametre-band (HF) modems. Implements GF(q) arithmetic, Reed-Solomon encoding, Berlekamp-Massey bounded distance decoding (BDD), Chase-II and Low-Complexity Chase (LCC) decoding, Koetter-Vardy (KV) interpolation, Roth-Ruckenstein root factorization, and frame-normalized symbol/tone energy gating across AWGN, impulsive/burst noise, narrowband interference, and Watterson fading channels.",
+  "creators": [
+    {
+      "name": "Malyutin, Alexander A.",
+      "affiliation": "JSC NVP PROTEK, Voronezh, Russian Federation",
+      "orcid": "0009-0002-6260-9818"
+    },
+    {
+      "name": "Portnichenko, Mikhail D.",
+      "affiliation": "JSC NVP PROTEK, Voronezh, Russian Federation",
+      "orcid": "0009-0007-1594-0475"
+    },
+    {
+      "name": "Zyuzin, Alexander N.",
+      "affiliation": "JSC NVP PROTEK, Voronezh, Russian Federation",
+      "orcid": "0009-0005-5087-7091"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Reed-Solomon codes",
+    "Koetter-Vardy decoding",
+    "algebraic soft-decision decoding",
+    "multiplicity assignment",
+    "M-FSK",
+    "HF communications",
+    "impulsive noise",
+    "narrowband interference",
+    "MATLAB"
+  ],
+  "access_right": "open"
+}
