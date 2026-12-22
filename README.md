@@ -1,6 +1,8 @@
 # Мягкое алгебраическое декодирование кодов Рида — Соломона с энергетической фильтрацией кратностей в ДКМВ-модемах с $M$-FSK
 # Soft-Decision Algebraic Decoding of Reed–Solomon Codes with Energy-Gated Multiplicity Assignment for $M$-FSK HF Modems
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25538352.svg)](https://doi.org/10.5281/zenodo.25538352)
+
 [**Русская версия**](#описание-проекта-ru) | [**English Version**](#overview-en)
 
 ---
